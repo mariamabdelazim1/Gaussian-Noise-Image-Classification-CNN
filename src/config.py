@@ -1,0 +1,25 @@
+from pathlib import Path
+
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATASET_DIR = PROJECT_ROOT / "dataset"
+EXTRA_IMAGES_DIR = PROJECT_ROOT / "extra_images"
+OUTPUT_DIR = PROJECT_ROOT / "outputs"
+CLEAN_DATASET_DIR = OUTPUT_DIR / "clean_dataset"
+AUGMENTED_DATASET_DIR = OUTPUT_DIR / "augmented_dataset"
+MODELS_DIR = OUTPUT_DIR / "models"
+REPORTS_DIR = OUTPUT_DIR / "reports"
+PLOTS_DIR = OUTPUT_DIR / "plots"
+EXTERNAL_PROCESSED_DIR = OUTPUT_DIR / "external_processed"
+
+IMAGE_SIZE = (160, 160)
+MIN_CLEAN_LONG_EDGE = 768
+RANDOM_SEED = 42
+N_FOLDS = 3
+EPOCHS = 10
+BATCH_SIZE = 32
+AUGMENTATIONS_PER_IMAGE = 4
+ANIMAL_CLASS_WEIGHT_MULTIPLIER = 2.0
+MIN_PEOPLE_DECISION_THRESHOLD = 0.98
+
+VALID_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"}
